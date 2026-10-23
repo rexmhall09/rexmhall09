@@ -4,7 +4,7 @@ I'm a computer science enthusiast attending **Lowell High School, Class of 2027*
 
 ## Featured Projects
 
-### [TUFF](https://github.com/rexmhall09/tuff)
+### [TUFF](https://github.com/tuff-app/tuff)
 
 Turbo Ultimate Field Fare is a MacOS app that lets users run models like Qwen, Gemma, and GPT-OSS models with expert-streaming, allowing for large models on devices without a lot of memory. It was originally a fork of drumih/turbo-fieldfare.
 
