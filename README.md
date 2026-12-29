@@ -1,34 +1,9 @@
 # Rex Hall
 
-I'm a computer science enthusiast attending **Lowell High School, Class of 2027**, based in **San Francisco, CA**. I enjoy playing and tinkering with tech and building random stuff.
-
-## Featured Projects
-
 ### [TUFF](https://github.com/tuff-app/tuff)
 
 Turbo Ultimate Field Fare is a MacOS app that lets users run models like Qwen, Gemma, and GPT-OSS models with expert-streaming, allowing for large models on devices without a lot of memory. It was originally a fork of drumih/turbo-fieldfare.
 
-### [IPABrew](https://github.com/LabGuy94/IPABrew)
-
-A project for reconstructing proto-language words using different algorithmic approaches.  
-Made at a hackathon :D
-
-### Also check out my game (sadly closed source) on Steam
-### [Jishin](https://store.steampowered.com/app/2883380/Jishin/)
-
-A tower-defense game built in Godot.  
-This is one of my bigger game-dev projects and shows my interest in interactive systems and gameplay design.
-
-## 2026 / 2027 Goals
-
-- Contribute to more open source projects
-- Build stronger AI and CS projects
-- Prepare for college-level CS, AI, and research opportunities
-
-## Profile Views
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rexmhall09&color=blueviolet&style=flat-square" alt="Profile Views" />
-</p>
 
 ## Connect With Me
 
