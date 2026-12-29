@@ -9,4 +9,5 @@ Turbo Ultimate Field Fare is a MacOS app that lets users run models like Qwen, G
 
 <p align="center">
   <a href="https://rexmhall09.github.io/">
+    CLICK HERE
 </p>
