@@ -1,6 +1,6 @@
 # Hi, I'm Rex
 
-I'm a student in San Francisco who likes tinkering with ML models. My website is **[rexmhall09.github.io](https://rexmhall.com)**.
+I'm a student in San Francisco who likes tinkering with ML models. My website is **[rexmhall.com](https://rexmhall.com)**.
 
 ## Projects
 
